@@ -16,8 +16,6 @@
 - [Methodology](#-methodology)
 - [Model Performance](#-model-performance)
 - [Technologies Used](#-technologies-used)
-- [Results](#-results--insights)
-- [Future Improvements](#-future-improvements)
 - [License](#-license)
 - [Contact](#-contact)
 
@@ -193,48 +191,6 @@ Focus on metrics suitable for imbalanced data:
 
 ---
 
-## 📊 Results & Insights
-
-### Key Findings
-1. **Severe Class Imbalance**: Only 0.172% of transactions are fraudulent
-2. **Feature Importance**: V14, V17, V12, V10 are top predictors
-3. **Time Patterns**: Fraud patterns vary by time of day
-4. **Amount Distribution**: Both very small and very large amounts show higher fraud rates
-5. **Model Performance**: Ensemble methods (XGBoost, Random Forest) significantly outperform linear models
-6. **SMOTE Impact**: Improves recall by 15-20% while maintaining high precision
-
-### Business Impact
-- **Cost Reduction**: Minimize financial losses from fraud
-- **Customer Experience**: Reduce false positives (blocked legitimate transactions)
-- **Compliance**: Interpretable models meet regulatory requirements
-- **Scalability**: Production-ready code for real-time deployment
-
----
-
-## 🔮 Future Improvements
-
-### Short-term
-- [ ] Hyperparameter tuning with GridSearchCV/RandomizedSearchCV
-- [ ] Add SHAP values for model explainability
-- [ ] Implement cross-validation with time-series split
-- [ ] Cost-sensitive learning based on business costs
-
-### Medium-term
-- [ ] Deep learning models (LSTM, Autoencoders for anomaly detection)
-- [ ] Ensemble stacking with meta-learner
-- [ ] Real-time prediction API (Flask/FastAPI)
-- [ ] Interactive dashboard (Streamlit/Plotly Dash)
-- [ ] Docker containerization
-
-### Long-term
-- [ ] Cloud deployment (AWS/Azure/GCP)
-- [ ] Model monitoring and drift detection
-- [ ] A/B testing framework
-- [ ] Automated retraining pipeline
-- [ ] Integration with payment processing systems
-
----
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
@@ -261,9 +217,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 📧 Email: zouyinghui20@outlook.com
 💼 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yinghui-zou)  
-🐙 GitHub: [@yourusername](https://github.com/yourusername)
+🐙 GitHub: [@yourusername](https://github.com/Jocelynzzh.git)
 
-**Project Link**: [https://github.com/yourusername/credit-card-fraud-detection](https://github.com/yourusername/credit-card-fraud-detection)
+**Project Link**: [https://github.com/yourusername/credit-card-fraud-detection](https://github.com/Jocelynzzh/Credit-Card-Fraud-Detection.git)
 
 ---
 
